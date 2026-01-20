@@ -2,7 +2,7 @@
 
 For additional information on installation and general usage, refer to the [official usage documentation](https://michaelthomasletts.com/boto3-refresh-session/usage.html).
 
-For technical API information, refer to the [official modules documentation](https://michaelthomasletts.com/boto3-refresh-session/modules/index.html).
+For technical information, refer to the [official API documentation](https://michaelthomasletts.com/boto3-refresh-session/modules/index.html).
 
 ## Changelog
 
